@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChronoNAD+ | Cellular Energy & Anti-Aging Supplement</title>
+    <link rel="stylesheet" href="/landing-1/melodrama/css/melodrama.css">
+    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="assets/animations.css">
+    <link rel="stylesheet" href="assets/hero-animations.css">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+
+        p {
+            font-family: "Manrope", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+        }
+    </style>
+
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="assets/logo.png" alt="CellStart Logo" class="logo">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#why-nad">Why NAD+</a></li>
+                <li><a href="#science">The Science</a></li>
+                <li><a href="#product">Product</a></li>
+            </ul>
+            <button class="cta-button">Order Now</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Background Video -->
+        <video class="hero-video" id="heroVideo" muted playsinline>
+            <source src="assets/hero.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <!-- Static Background Image (hidden initially) -->
+        <div class="hero-image-bg" id="heroImageBg"></div>
+
+        <!-- Video Overlay -->
+        <div class="hero-overlay"></div>
+
+        <!-- Hero Content -->
+        <div class="container">
+            <div class="hero-content" id="heroContent">
+                <h1 class="hero-title">
+                    <span class="highlight">Turn Back Time</span><br>
+                    At The Cellular Level
+                </h1>
+                <p class="hero-subtitle">
+                    ChronoNAD+ restores your cellular energy, helping you feel more vibrant and energized every
+                    single day.
+                </p>
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">⚡</div>
+                        <span>Boost Energy</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🧬</div>
+                        <span>DNA Repair</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🔬</div>
+                        <span>Cellular Health</span>
+                    </div>
+                </div>
+                <button class="cta-button-large">Get Started Today</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why NAD+ Section -->
+    <section id="why-nad" class="why-nad">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why is NAD+ Essential?</h2>
+                <p class="section-subtitle">As we age, NAD+ levels decline dramatically, affecting every cell in your
+                    body</p>
+            </div>
+
+            <div class="nad-content">
+                <div class="nad-image-wrapper">
+                    <!-- Placeholder for clinical aging image -->
+                    <div class="clinical-image-placeholder">
+                        <div class="placeholder-content">
+                            <span class="placeholder-icon">📊</span>
+                            <p>Clinical Image:<br>NAD+ Decline with Age</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nad-info">
+                    <div class="info-card">
+                        <div class="card-icon">🔋</div>
+                        <h3>Energy Production</h3>
+                        <p>NAD+ is crucial for converting food into cellular energy (ATP). Without adequate NAD+, your
+                            cells can't produce the energy you need to thrive.</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="card-icon">🛡️</div>
+                        <h3>DNA Repair</h3>
+                        <p>NAD+ activates PARP1 enzymes that repair DNA damage. As we age, DNA damage increases, making
+                            NAD+ even more critical for longevity.</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="card-icon">⚙️</div>
+                        <h3>Cellular Regeneration</h3>
+                        <p>NAD+ activates sirtuins (SIRT1, SIRT3, SIRT6) that regulate autophagy, reduce inflammation,
+                            and maintain genomic stability for healthy cell division.</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="card-icon">📉</div>
+                        <h3>The Decline Problem</h3>
+                        <p>By age 50, your NAD+ levels can drop by 50% or more. This decline contributes to aging
+                            symptoms like fatigue, cognitive decline, and reduced vitality.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Science Demonstration Section -->
+    <section id="science" class="science-section">
+        <div class="container">
+            <div class="section-header dark">
+                <h2 class="section-title">The Science Behind ChronoNAD+</h2>
+                <p class="section-subtitle">Watch how NAD+ supplementation can restore your cellular vitality</p>
+            </div>
+
+            <!-- Interactive NAD+ Level Chart -->
+            <div class="science-demo">
+                <div class="demo-controls">
+                    <button class="demo-button active" data-state="before">Before Supplementation</button>
+                    <button class="demo-button" data-state="after">After Supplementation</button>
+                </div>
+
+                <div class="chart-container">
+                    <div class="chart-wrapper">
+                        <h3 class="chart-title">NAD+ Levels Over Time</h3>
+                        <canvas id="nadChart"></canvas>
+                        <div class="chart-legend">
+                            <div class="legend-item">
+                                <span class="legend-color" style="background: #94a3b8;"></span>
+                                <span>Age-Related Decline</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-color" style="background: #60a5fa;"></span>
+                                <span>With ChronoNAD+</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="metrics-grid">
+                        <div class="metric-card">
+                            <div class="metric-icon">⚡</div>
+                            <div class="metric-value" id="energyMetric">45%</div>
+                            <div class="metric-label">Energy Levels</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon">🧬</div>
+                            <div class="metric-value" id="dnaMetric">38%</div>
+                            <div class="metric-label">DNA Repair Capacity</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon">🔬</div>
+                            <div class="metric-value" id="cellularMetric">52%</div>
+                            <div class="metric-label">Cellular Function</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- How NAD+ Works -->
+            <div class="mechanism-section">
+                <h3 class="mechanism-title">How NAD+ Powers Your Cells</h3>
+                <div class="mechanism-flow">
+                    <div class="flow-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>Electron Transfer</h4>
+                            <p>NAD+ accepts electrons from glucose during glycolysis and the Krebs cycle, converting to
+                                NADH</p>
+                        </div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>Mitochondrial Transport</h4>
+                            <p>NADH delivers electrons to the mitochondria's electron transport chain</p>
+                        </div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>Energy Production</h4>
+                            <p>Proton gradient drives ATP synthase, creating cellular energy (ATP)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Clinical Image Placeholder -->
+                <div class="clinical-diagram-placeholder">
+                    <div class="placeholder-content">
+                        <span class="placeholder-icon">🔬</span>
+                        <p>Clinical Diagram:<br>Mitochondrial ATP Production Process</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Enzyme Systems -->
+            <div class="enzyme-section">
+                <h3 class="enzyme-title">NAD+ Activates Critical Longevity Enzymes</h3>
+                <div class="enzyme-grid">
+                    <div class="enzyme-card">
+                        <h4>Sirtuins (SIRTs)</h4>
+                        <ul>
+                            <li><strong>SIRT1:</strong> Promotes autophagy & reduces inflammation</li>
+                            <li><strong>SIRT3:</strong> Enhances mitochondrial function</li>
+                            <li><strong>SIRT6:</strong> Maintains genomic stability & telomere integrity</li>
+                        </ul>
+                    </div>
+                    <div class="enzyme-card">
+                        <h4>PARPs</h4>
+                        <ul>
+                            <li><strong>PARP1:</strong> Essential for DNA repair mechanisms</li>
+                            <li>Regulates base excision repair (BER)</li>
+                            <li>Increases activity with age as DNA damage accumulates</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Section -->
+    <section id="product" class="product-section">
+        <div class="container">
+            <div class="product-content">
+                <div class="product-image-main">
+                    <img src="assets/product.png" alt="ChronoNAD+" class="product-main-image">
+                    <div class="product-badge">Clinically Formulated</div>
+                </div>
+                <div class="product-details">
+                    <h2 class="product-title">ChronoNAD+</h2>
+                    <p class="product-tagline">Your Daily Cellular Energy Supplement</p>
+                    <div class="product-benefits">
+                        <div class="benefit-item">✓ Once-daily formula</div>
+                        <div class="benefit-item">✓ Restores NAD+ levels</div>
+                        <div class="benefit-item">✓ Supports healthy aging</div>
+                        <div class="benefit-item">✓ Enhances energy & vitality</div>
+                        <div class="benefit-item">✓ Promotes DNA repair</div>
+                        <div class="benefit-item">✓ 100% pure ingredients</div>
+                    </div>
+                    <div class="product-cta">
+                        <div class="price-section">
+                            <span class="price">$79.99</span>
+                            <span class="price-detail">30-day supply</span>
+                        </div>
+                        <button class="cta-button-large">Order Now</button>
+                    </div>
+                    <p class="guarantee">30-Day Money-Back Guarantee</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="assets/logo.png" style="width: min-content;" alt="CellStart Logo" class="footer-logo">
+                    <p>Revolutionizing cellular health, one cell at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#why-nad">Why NAD+</a></li>
+                        <li><a href="#science">The Science</a></li>
+                        <li><a href="#product">Product</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>info@cellstart.com</p>
+                    <p>1-800-CELLSTART</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CellStart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/chart.js"></script>
+    <script src="assets/main.js"></script>
+</body>
+
+</html>

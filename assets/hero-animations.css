@@ -1,0 +1,124 @@
+/* ===========================
+   Hero Section Advanced Animations
+   =========================== */
+
+/* Staggered content reveal animations */
+.hero-content.show .hero-title {
+    animation: slideInFromLeft 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards;
+    opacity: 0;
+}
+
+.hero-content.show .hero-subtitle {
+    animation: slideInFromLeft 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
+    opacity: 0;
+}
+
+.hero-content.show .hero-features {
+    animation: slideInFromLeft 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.5s forwards;
+    opacity: 0;
+}
+
+.hero-content.show .feature-item:nth-child(1) {
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.7s forwards;
+    opacity: 0;
+}
+
+.hero-content.show .feature-item:nth-child(2) {
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.85s forwards;
+    opacity: 0;
+}
+
+.hero-content.show .feature-item:nth-child(3) {
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 1s forwards;
+    opacity: 0;
+}
+
+.hero-content.show .cta-button-large {
+    animation: slideInFromLeft 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.8s forwards;
+    opacity: 0;
+}
+
+/* Slide in from left animation */
+@keyframes slideInFromLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Fade in and move up animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Enhanced button hover with glow effect */
+.hero-content.show .cta-button-large {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content.show .cta-button-large::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s ease, height 0.6s ease;
+}
+
+.hero-content.show .cta-button-large:hover::before {
+    width: 400px;
+    height: 400px;
+}
+
+.hero-content.show .cta-button-large:hover {
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+/* Text shadow enhancement on reveal */
+.hero-content.show .hero-title {
+    text-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Feature icons pulse on reveal */
+.hero-content.show .feature-icon {
+    animation: iconPulse 2s ease-in-out 1.5s infinite;
+}
+
+@keyframes iconPulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* Gradient overlay animation */
+.hero-overlay {
+    animation: overlayShift 20s ease-in-out infinite;
+}
+
+@keyframes overlayShift {
+    0%, 100% {
+        background: linear-gradient(to right, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0.4) 60%, rgba(0, 0, 0, 0.2) 100%);
+    }
+    50% {
+        background: linear-gradient(to right, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.5) 60%, rgba(0, 0, 0, 0.3) 100%);
+    }
+}

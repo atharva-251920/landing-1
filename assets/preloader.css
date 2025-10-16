@@ -1,0 +1,54 @@
+/* ===========================
+   Loading State & Preloader
+   =========================== */
+
+/* Optional: Add a subtle preloader */
+.hero-preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--primary-text);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 1;
+    transition: opacity 0.6s ease-out;
+}
+
+.hero-preloader.hide {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.preloader-logo {
+    width: 150px;
+    height: auto;
+    animation: logoFade 2s ease-in-out infinite;
+}
+
+@keyframes logoFade {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 1; }
+}
+
+/* Video loading state */
+.hero-video {
+    background: var(--primary-text);
+}
+
+/* Ensure smooth video start */
+.hero-video[poster] {
+    object-fit: cover;
+}
+
+/* Performance optimization */
+.hero-content * {
+    will-change: opacity, transform;
+}
+
+.hero-content.show * {
+    will-change: auto;
+}
